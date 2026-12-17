@@ -1,7 +1,7 @@
 Assunto: Por quais produtos começar?
 Pré-header: Confira uma seleção com os queridinhos dos clientes
 
-Chérie, por quais produtos começar?
+CHÉRIE, POR QUAIS PRODUTOS COMEÇAR?
 
 Olá, {{NOME}}!
 
@@ -44,7 +44,7 @@ Prata: R$ 2.000 a R$ 5.999 — 25% de lucro
 Ouro: R$ 6.000 a R$ 19.999 — 30% de lucro
 Diamante: acima de R$ 20.000 — 35% de lucro
 
-Quero fazer meu primeiro pedido: https://revendedor.loccitaneaubresil.com/?utm_source=email&utm_medium=crm&utm_campaign=revenda_intencoes&utm_content=loccitane_intencoes_d5
+QUERO FAZER MEU PRIMEIRO PEDIDO: https://revendedor.loccitaneaubresil.com/?utm_source=email&utm_medium=crm&utm_campaign=revenda_intencoes&utm_content=loccitane_intencoes_d5
 
 Chérie, comece pelos seus favoritos, descubra os queridinhos das suas clientes e construa sua revenda do seu jeito.
 

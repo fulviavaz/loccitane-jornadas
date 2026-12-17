@@ -1,7 +1,7 @@
 Assunto: Dúvidas sobre a revenda?
 Pré-header: Veja como funciona modelo do programa e as dúvidas mais comuns
 
-Chérie, ficou com alguma dúvida sobre a revenda?
+CHÉRIE, FICOU COM ALGUMA DÚVIDA SOBRE A REVENDA?
 
 Olá, {{NOME}}!
 
@@ -27,9 +27,7 @@ Sim! Você terá acesso à revista digital, materiais de divulgação para redes
 
 Além disso, nos ciclos em que fizer pedido, você também recebe amostras para apoiar suas vendas e apresentar os produtos às clientes.
 
-Saiba mais: https://reve.loccitaneaubresil.com/?utm_source=email&utm_medium=crm&utm_campaign=revenda_intencoes&utm_content=loccitane_intencoes_d3
-
-Quero fazer meu primeiro pedido: https://revendedor.loccitaneaubresil.com/?utm_source=email&utm_medium=crm&utm_campaign=revenda_intencoes&utm_content=loccitane_intencoes_d3
+QUERO FAZER MEU PRIMEIRO PEDIDO: https://revendedor.loccitaneaubresil.com/?utm_source=email&utm_medium=crm&utm_campaign=revenda_intencoes&utm_content=loccitane_intencoes_d3
 
 Ainda ficou alguma dúvida?
 

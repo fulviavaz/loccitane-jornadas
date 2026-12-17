@@ -1,7 +1,7 @@
 Assunto: {{NOME}}, este mês é todo seu!
 Pré-header: Hoje, celebramos seu dia e tudo que você constrói com nossa marca
 
-Chérie, hoje o motivo da celebração é você
+CHÉRIE, HOJE O MOTIVO DA CELEBRAÇÃO É VOCÊ!
 
 Olá, {{NOME}}!
 

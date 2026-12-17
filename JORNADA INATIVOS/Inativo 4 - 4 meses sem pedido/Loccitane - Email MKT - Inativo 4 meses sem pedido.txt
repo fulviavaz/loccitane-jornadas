@@ -1,7 +1,7 @@
 Assunto: Suba de nível e aumente seu lucro
 Pré-header: Veja como chegar ao nível Prata e desbloquear novos benefícios
 
-Chérie, seu próximo nível está mais próximo do que parece
+CHÉRIE, SEU PRÓXIMO NÍVEL ESTÁ MAIS PRÓXIMO DO QUE PARECE!
 
 Olá, {{NOME}}!
 
@@ -29,7 +29,7 @@ Netshoes, Mizuno e Fila: descontos especiais
 
 Fique atenta, chérie: para o pedido contar no plano, o boleto à vista precisa estar pago e aprovado até o último dia do ciclo.
 
-Quero montar meu próximo pedido: https://revendedor.loccitaneaubresil.com/?utm_source=email&utm_medium=crm&utm_campaign=revenda_inativo&utm_content=loccitane_inativo_4m
+QUERO MONTAR MEU PRÓXIMO PEDIDO: https://revendedor.loccitaneaubresil.com/?utm_source=email&utm_medium=crm&utm_campaign=revenda_inativo&utm_content=loccitane_inativo_4m
 
 Seu crescimento acontece passo a passo e cada ciclo pode te levar ainda mais longe.
 
